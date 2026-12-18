@@ -15,7 +15,7 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Ramon Putro Prakoso — Mobile & Web Developer",
+  title: "ramonnpp.dev",
   description:
     "Personal portfolio of Ramon Putro Prakoso, a software developer building responsive cross-platform mobile apps with Flutter and modern web interfaces with JavaScript, HTML and CSS.",
   keywords: [
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: "Ramon Putro Prakoso" }],
   openGraph: {
-    title: "Ramon Putro Prakoso — Mobile & Web Developer",
+    title: "ramonnpp.dev",
     description:
       "Flutter, Dart and JS/HTML/CSS developer focused on clean architecture, maintainable state management and user-centered interfaces.",
     type: "website",
